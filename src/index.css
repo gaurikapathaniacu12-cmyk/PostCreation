@@ -35,9 +35,9 @@
   --color-border-glow:   rgba(201,151,58,0.15);
 
   /* ── Semantic ── */
-  --color-success:        #4E9E7A;
+  --color-success:        hsl(290, 34%, 46%);
   --color-success-light:  rgba(78,158,122,0.08);
-  --color-success-border: rgba(78,158,122,0.2);
+  --color-success-border: rgba(149, 158, 78, 0.2);
 
   --color-warning:        #C9973A;
   --color-warning-light:  rgba(201,151,58,0.08);
@@ -181,7 +181,7 @@ textarea:-webkit-autofill {
   background: var(--gradient-accent);
   border-radius: var(--radius-md);
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 2px 12px rgba(201,151,58,0.25);
+  box-shadow: 0 2px 12px rgba(116, 89, 38, 0.25);
   flex-shrink: 0;
 }
 .sidebar__logo-text {
